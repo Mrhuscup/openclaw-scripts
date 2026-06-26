@@ -1,2 +1,5 @@
 # keep this simple
 *.log
+
+# local-only patch 文档(patches/ 目录不进 git,只本地留档)
+patches/
